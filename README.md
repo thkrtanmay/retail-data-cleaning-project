@@ -1,20 +1,32 @@
-Retail Orders Data Cleaning Project
-Objective
-Perform data cleaning and structural validation on a retail orders dataset.
+VirtualWorks Data Analytics Internship Projects
+This repository contains my data analytics internship assignments, completed using Excel and Python.
 
-Cleaning Tasks Performed
-Removed duplicate records
-Standardized date formats
-Standardized city names
-Standardized categories
-Cleaned unit prices
-Handled missing values
-Corrected invalid ratings
-Validated cleaned dataset
-Files
-Retail_Data_Cleaning.xlsx
-Validation Checks
-No duplicate records
-Consistent formats
-Cleaned missing values
-Valid ranges maintained
+Task 1: Data Cleaning and Structural Validation
+Cleaned and validated a retail orders dataset using Excel.
+
+Key activities:
+
+Data profiling
+Duplicate removal
+Missing value handling
+Data standardization
+Structural validation
+View Task 1
+
+Task 2: Customer Churn Analysis
+Analyzed 7,043 telecom customer records to identify factors associated with customer churn.
+
+Key findings:
+
+Overall churn rate: 26.3%
+Month-to-month contract churn: 41.9%
+First-year customer churn: 42.8%
+View Task 2
+
+Tools Used
+Microsoft Excel
+Python
+Pandas
+Matplotlib
+Author
+Tanmay Singh BBA - Business Analytics Harcourt Butler Technical University, Kanpur
