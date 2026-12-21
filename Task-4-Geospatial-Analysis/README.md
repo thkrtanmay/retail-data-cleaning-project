@@ -16,8 +16,8 @@ sales, profit, orders, customers, and locations.
 - Suggest suitable locations for business expansion.
 
 ## Tools
-- Microsoft Excel or Python
-- Power BI or Tableau
+- Python
+- Power BI
 - Geospatial Data Visualization
 
 ## Planned Recommendations
