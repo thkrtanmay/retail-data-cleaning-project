@@ -22,7 +22,7 @@ sales, profit, orders, products, and regions.
 - Sales Growth
 
 ## Tools
-- Power BI, Tableau Public, or Looker Studio
+- Power BI
 - Data Visualization
 - Dashboard Development
 
