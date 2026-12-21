@@ -17,7 +17,7 @@ page views, traffic sources, and visitor engagement.
 - Compare mobile and desktop visitors.
 
 ## Tools
-- Google Sheets or Python
+- Python
 - Data Visualization
 - Web Traffic Analysis
 
